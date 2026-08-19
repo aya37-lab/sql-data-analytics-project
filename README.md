@@ -9,7 +9,7 @@ This project covers database setup, exploration, customer and product analysis,
 and business KPI reporting across 78,000+ records.
 
 ## 📖 Full Documentation & Screenshots
-👉 **[Click here to view complete project documentation on Notion](https://www.notion.so/3686a1bbb6e4807796eef5f9f8693ea3?source=copy_link)**
+👉 **[Click here to view complete project documentation on Notion](/Project-1-SQL-EDA-3686a1bbb6e4807796eef5f9f8693ea3?source=copy_link)**
 
 ## 🗄️ Database Structure
 | Table | Rows | Description |
